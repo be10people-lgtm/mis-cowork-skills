@@ -1,0 +1,26 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__mcp-registry__list_connectors",
+      "mcp__mcp-registry__search_mcp_registry",
+      "Skill(update-config)",
+      "Skill(update-config:*)",
+      "Bash(python -c \"import json; f=open\\(r'C:\\\\Users\\\\maria\\\\.claude\\\\settings.json'\\); json.load\\(f\\); print\\('JSON válido'\\)\")",
+      "WebSearch",
+      "Bash(cp -r /c/cowork-skills/mcp-builder /c/Users/maria/.claude/skills/mcp-builder)",
+      "Bash(cp -r /c/cowork-skills/langsmith-fetch /c/Users/maria/.claude/skills/langsmith-fetch)",
+      "Bash(cp -r /c/cowork-skills/webapp-testing /c/Users/maria/.claude/skills/webapp-testing)",
+      "mcp__Claude_in_Chrome__tabs_context_mcp",
+      "mcp__Claude_in_Chrome__navigate",
+      "mcp__Claude_in_Chrome__get_page_text",
+      "Bash(git clone *)",
+      "Bash(python generate_pdf.py)",
+      "Bash(py --version)",
+      "Bash(python3.exe --version)",
+      "PowerShell(Get-Command python, python3, py -ErrorAction SilentlyContinue)",
+      "PowerShell($f = Get-Item \"C:\\\\Users\\\\maria\\\\Documents\\\\HR_AI_Consulting_Pymes_Research_20260504\\\\research_report_20260504_hr_ai_consulting_pymes.pdf\"; \"$\\([math]::Round\\($f.Length/1KB, 1\\)\\) KB — $\\($f.FullName\\)\")",
+      "Read(//c/Users/maria/.claude/skills/**)",
+      "Read(//c/Users/maria/.claude/commands/**)"
+    ]
+  }
+}
